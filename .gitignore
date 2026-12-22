@@ -7,3 +7,12 @@ logs
 
 # Local issue tracker
 .scratch/
+
+# OS files
+._*
+Thumbs.db
+desktop.ini
+# IDE and editor files
+*.iml
+.vscode/
+*.swp
